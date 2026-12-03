@@ -8,9 +8,8 @@
 
     <PackageId>Maple.Result.Extensions.MinimalApi</PackageId>
     <Title>Provides mapping of the Maple.Result to the .NET Minimal API IResult.</Title>
-    <Description>Provides mapping of the Maple.Result to the .NET Minimal API IResult.</Description>
+    <Description>Maps Maple.Result to ASP.NET Core Minimal API results (IResult).</Description>
     <Authors>Tom Maple</Authors>
-    <PublisherName>Tom Maple</PublisherName>
     <PackageIcon>icon.png</PackageIcon>
     <PackageTags>Result;Error;RFC-9457;RFC-7807</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
