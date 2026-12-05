@@ -8,8 +8,8 @@ internal static class TemplatedMessageMapper
             ? source.Params
             : null;
 
-        return source is null 
-            ? null 
+        return source is null
+            ? null
             : new ViewModels.TemplatedMessage(source.TemplateId, @params);
     }
 }

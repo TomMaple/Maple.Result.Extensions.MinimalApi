@@ -6,10 +6,10 @@ using System.Net;
 
 namespace Maple.Result.Extensions.MinimalApi.Tests.Unit;
 
+using ErrorDetail = MinimalApi.ViewModels.ErrorDetail;
 // The aliases are declared inside the namespace so that they take precedence over the Maple.Result types
 // of the same name.
 using IResult = Microsoft.AspNetCore.Http.IResult;
-using ErrorDetail = MinimalApi.ViewModels.ErrorDetail;
 using TemplatedMessage = MinimalApi.ViewModels.TemplatedMessage;
 
 public class MinimalApiResultExtensionsTests

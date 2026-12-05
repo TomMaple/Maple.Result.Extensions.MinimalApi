@@ -1,24 +1,36 @@
 <Solution>
-  <Folder Name="/.github/" />
+  <Folder Name="/.github/">
+    <File Path=".github/dependabot.yml" />
+  </Folder>
+  <Folder Name="/.github/scripts/">
+    <File Path=".github/scripts/changes.py" />
+    <File Path=".github/scripts/conventional_commit.py" />
+    <File Path=".github/scripts/filter_sarif.py" />
+    <File Path=".github/scripts/release_state.py" />
+    <File Path=".github/scripts/version.py" />
+  </Folder>
   <Folder Name="/.github/workflows/">
     <File Path=".github/workflows/build-and-publish.yml" />
   </Folder>
   <Folder Name="/.resources/">
     <File Path=".resources/icon.png" />
   </Folder>
-  <Folder Name="/docs/">
+  <Folder Name="/root/">
+    <File Path=".editorconfig" />
+    <File Path=".git-blame-ignore-revs" />
+    <File Path=".gitattributes" />
+    <File Path=".gitignore" />
+    <File Path="cliff.toml" />
+    <File Path="Directory.Build.props" />
+    <File Path="global.json" />
     <File Path="LICENSE" />
     <File Path="README.md" />
-  </Folder>
-  <Folder Name="/Solution Items/">
-    <File Path=".editorconfig" />
-    <File Path=".gitignore" />
-    <File Path="global.json" />
   </Folder>
   <Folder Name="/src/">
     <Project Path="src/Maple.Result.Extensions.MinimalApi/Maple.Result.Extensions.MinimalApi.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <File Path="tests/CodeCoverage.config" />
     <Project Path="tests/Maple.Result.Extensions.MinimalApi.Tests.Functional/Maple.Result.Extensions.MinimalApi.Tests.Functional.csproj" />
     <Project Path="tests/Maple.Result.Extensions.MinimalApi.Tests.Unit/Maple.Result.Extensions.MinimalApi.Tests.Unit.csproj" />
   </Folder>
