@@ -60,8 +60,8 @@
       },
       "Maple.Result": {
         "type": "Transitive",
-        "resolved": "2.8.0",
-        "contentHash": "/MP6UWRhq3meNnn47QdAvly9chfs6/S27/Pps0anwLm2W2oax8nlKKfoMyoCSplsKFpi9K5ITGBN05yWSeckyg=="
+        "resolved": "2.8.12",
+        "contentHash": "fbEnO1KPt+t4unqAtQyYOLLypdTCQP3excRThCQO31FBb6wkHUkoHVQ3PRAgpyYOyp1DPLFzfAXRndJ7dJjDhQ=="
       },
       "Microsoft.ApplicationInsights": {
         "type": "Transitive",
@@ -202,7 +202,7 @@
       "maple.result.extensions.minimalapi": {
         "type": "Project",
         "dependencies": {
-          "Maple.Result": "[2.8.0, )"
+          "Maple.Result": "[2.8.12, )"
         }
       }
     }
