@@ -11,6 +11,8 @@ namespace Maple.Result.Extensions.MinimalApi.ViewModels;
 /// </remarks>
 public sealed record TemplatedMessage
 {
+    #region constructors
+
     /// <summary>
     ///     Initializes a new instance of the <see cref="TemplatedMessage" /> class with the specified template identifier and
     ///     optional parameters.
@@ -25,6 +27,8 @@ public sealed record TemplatedMessage
         TemplateId = templateId;
         Params = parameters;
     }
+
+    #endregion
 
     /// <summary>
     ///     Gets the identifier of the message template.
